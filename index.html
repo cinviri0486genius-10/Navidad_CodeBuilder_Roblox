@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luau Code Builder - Edición Navidad 🎄</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="snow-canvas"></canvas>
+
+    <div class="app-wrapper">
+        <header class="topbar">
+            <div class="brand">
+                <span class="roblox-icon"></span>
+                <h1>LUAU STUDIO <span class="accent">// NAVIDAD 🎄</span></h1>
+            </div>
+            <div class="hud">
+                <div class="pill">Misión <span id="level-display">1</span> / 6</div>
+                <div class="pill xp-pill">🎁 XP: <span id="xp-display">0</span></div>
+            </div>
+        </header>
+
+        <main class="main-grid">
+            <!-- Panel Izquierdo: Misión y Escenario -->
+            <section class="stage-panel">
+                <div class="mission-card">
+                    <span class="mission-tag" id="mission-tag">Misión 1</span>
+                    <h2 id="mission-title">Cargando misión...</h2>
+                    <p id="mission-desc"></p>
+                </div>
+
+                <div class="workspace-box">
+                    <div class="workspace-label">❄️ Workspace.RegaloNavidad</div>
+                    <div class="roblox-part" id="roblox-part">Part</div>
+                    <div class="part-status" id="part-status">Anchored: false | Transparency: 0</div>
+                </div>
+
+                <div class="output-console" id="output-console">
+                    &gt; Output: Listo para ejecutar tu script navideño...
+                </div>
+            </section>
+
+            <!-- Panel Derecho: Constructor de Código -->
+            <section class="builder-panel">
+                <div class="bank-section">
+                    <h3>🧩 1. Haz clic en las líneas de código para armar tu script:</h3>
+                    <div class="code-bank" id="code-bank"></div>
+                </div>
+
+                <div class="editor-section">
+                    <div class="editor-bar">
+                        <span>📜 NavidadScript.lua (Tu Código)</span>
+                        <button class="btn-small" id="clear-btn">🗑 Limpiar</button>
+                    </div>
+                    <div class="script-area" id="script-area">
+                        <div class="empty-msg">Haz clic en las piezas de arriba para agregarlas aquí...</div>
+                    </div>
+                </div>
+
+                <div class="action-bar">
+                    <button class="btn-run" id="run-btn">▶ Ejecutar Script (Run)</button>
+                    <button class="btn-hint" id="hint-btn">💡 Pista</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal de Victoria -->
+    <div class="modal hidden" id="win-modal">
+        <div class="modal-content">
+            <h2>🎅 ¡Script Ejecutado con Éxito! 🎄</h2>
+            <p id="win-explanation"></p>
+            <button class="btn-run" id="next-btn">Siguiente Misión ➔</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
